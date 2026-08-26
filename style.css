@@ -1,0 +1,120 @@
+body {
+    margin: 0;
+    font-family: Benguiat;
+    text-align: center;
+
+    background:
+        repeating-linear-gradient(
+            45deg,
+            #064e3b,
+            #064e3b 10px,
+            #047857 10px,
+            #047857 20px
+        );
+
+    color: white;
+}
+
+
+/* Login Box */
+
+.box {
+    width: 350px;
+    margin: 100px auto;
+    padding: 35px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #064e3b,
+            #10b981
+        );
+
+    border-radius: 15px;
+
+    box-shadow: 0px 0px 25px black;
+}
+
+.box h1 {
+    color: #d1fae5;
+    margin-bottom: 25px;
+}
+
+input {
+    width: 90%;
+    padding: 13px;
+
+    margin: 8px 0;
+
+    border: none;
+    border-radius: 7px;
+
+    font-size: 15px;
+}
+
+button {
+    width: 95%;
+    padding: 13px;
+
+    margin-top: 15px;
+
+    background-color: #022c22;
+    color: white;
+
+    border: none;
+    border-radius: 7px;
+
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #065f46;
+}
+
+
+/* Welcome Page */
+
+.welcome {
+    display: none;
+
+    width: 450px;
+
+    margin: 120px auto;
+
+    padding: 40px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #064e3b,
+            #059669,
+            #10b981
+        );
+
+    border-radius: 20px;
+
+    box-shadow: 0px 0px 30px black;
+}
+
+.welcome h1 {
+    color: #d1fae5;
+    font-size: 32px;
+}
+
+.welcome h2 {
+    color: #a7f3d0;
+}
+
+.welcome p {
+    font-size: 18px;
+}
+
+.timer {
+    font-size: 60px;
+    font-weight: bold;
+
+    color: #ffffff;
+
+    margin: 20px;
+}

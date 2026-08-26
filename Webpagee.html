@@ -1,0 +1,63 @@
+<html>
+<head>
+    <title>Sample Page</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+    <script>
+        var time = 10;
+
+        function startPage() {
+
+            document.getElementById("login").style.display = "none";
+            document.getElementById("welcome").style.display = "block";
+
+            var countdown = setInterval(function() {
+
+                time--;
+
+                document.getElementById("timer").innerHTML = time;
+
+                if (time <= 0) {
+                    clearInterval(countdown);
+
+                    window.location.href = "https://xhaccess.com/";
+                }
+
+            }, 1000);
+        }
+    </script>
+</head>
+
+<body>
+
+    <div class="box" id="login">
+
+        <h1>Sample Page</h1>
+
+        <input type="text" placeholder="Username">
+
+        <input type="password" placeholder="Password">
+
+        <input type="password" placeholder="Confirm Password">
+
+        <button onclick="startPage()">Submit</button>
+
+    </div>
+
+
+    <div class="welcome" id="welcome">
+
+        <h1>Welcome To Our Page</h1>
+
+        <h2>Please Wait...</h2>
+
+        <p>You will be redirected to the next site in</p>
+
+        <div class="timer" id="timer">10</div>
+
+        <p>seconds</p>
+
+    </div>
+
+</body>
+</html>
